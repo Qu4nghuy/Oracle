@@ -1,0 +1,27 @@
+{
+  "name": "oracle-login-app",
+  "version": "1.0.0",
+  "description": "Trang web đăng nhập với Oracle Database và SQL Firewall",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "oracle",
+    "login",
+    "sql-firewall"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "oracledb": "^6.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
